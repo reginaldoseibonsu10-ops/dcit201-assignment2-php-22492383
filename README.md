@@ -1,4 +1,4 @@
-# dcit201-assignment2-php-22492383
+# DCIT 201 Assignment 2: OOP Principles in PHP
 
 **Name:** Reginald Fiifi Osei-Bonsu
  **Student ID:** 22492383
